@@ -1,14 +1,9 @@
-"""Optional web search fallback."""
+"""Offline-first web search fallback."""
 from __future__ import annotations
 
 import os
 from dataclasses import dataclass
 from typing import Sequence
-
-try:
-  import requests  # type: ignore[import-untyped]
-except Exception:  # pragma: no cover
-  requests = None  # type: ignore[assignment]
 
 @dataclass
 class WebResult:
@@ -18,10 +13,9 @@ class WebResult:
 
 class WebSearch:
   def __init__(self, engine: str | None = None) -> None:
-    self.engine = engine or os.environ.get("LSS_WEB_ENGINE", "none")
+    self.engine = engine or os.environ.get("LSS_WEB_ENGINE", "offline")
 
   def search(self, query: str, limit: int = 5) -> list[WebResult]:
-    if self.engine == "none" or requests is None:
+    if self.engine == "offline":
       return []
-    # placeholder: wire to your preferred search API
     return []
