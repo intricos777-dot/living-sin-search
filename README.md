@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Living Sin Search
 
 Local-first answer engine. Indexes your repos/docs/notes, answers via local LLM, optional web fallback.

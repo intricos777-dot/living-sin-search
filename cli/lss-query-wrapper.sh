@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 # lss-query-wrapper.sh — reads trigger file, runs lss.py, cleans up
 set -euo pipefail
 
