@@ -26,4 +26,4 @@ fi
 ARGS+=(--query "$QUERY")
 
 echo "[lss-wrapper] running: lss.py ${ARGS[*]}" >&2
-exec /usr/bin/python3 /home/sin/Projects/living-sin-search/cli/lss.py "${ARGS[@]}"
+exec /usr/bin/python3 /home/livings/Projects/living-sin-search/cli/lss.py "${ARGS[@]}"

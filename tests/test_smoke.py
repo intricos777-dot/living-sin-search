@@ -15,7 +15,7 @@ from core.retrieval.retriever import Retriever
 
 TEST_INDEX = os.path.join(os.environ.get("TMPDIR", "/tmp"), "lss-smoke-index")
 TEST_FILES = [
-    "/home/sin/Projects/living-sin-search/README.md",
+    "/home/livings/Projects/living-sin-search/README.md",
 ]
 
 
