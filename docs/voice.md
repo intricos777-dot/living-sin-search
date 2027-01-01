@@ -4,7 +4,7 @@
 Record audio, get spoken answers.
 
 Usage:
-  lss-voice recording.wav /home/livings/Projects
+  lss-voice recording.wav /home/sin/Projects
 
 Requires:
   pip install edge-tts openai

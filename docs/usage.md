@@ -2,7 +2,7 @@
 # Usage
 
 CLI:
-  python3 cli/lss.py "your question" /home/livings/Projects
+  python3 cli/lss.py "your question" /home/sin/Projects
 
 Daemon:
   systemctl --user enable --now ~/Projects/living-sin-search/deploy/lss.service
